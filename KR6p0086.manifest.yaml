@@ -1,0 +1,84 @@
+canonical_identifier: bkk:krp/KR6p0086/v1
+canonical_location: https://kanripo.org/bkk/KR6p0086/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 西方要決科註
+  identifiers:
+    alt_id:
+    - X61n1145
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1145.xml
+    old_id: X61n1145
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0086_000.yaml, hash: 'sha256:7deccbdaaec335cbe21aa116bba845a86c4e57699ea61dba610b35783e4d92b5'}
+  - {seq: 1, filename: KR6p0086_001.yaml, hash: 'sha256:2450bbdbb3f0d8b0662b3abb4bac8b71d33f23233f012cb97f40cb65be6b4086'}
+  - {seq: 2, filename: KR6p0086_002.yaml, hash: 'sha256:bad4d50e4b314b1730fead7b194836b36ef07e9be124ed0f64a9fda8f0f8dba2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6p0086_001.markers.yaml, hash: 'sha256:26cf54f202f553720412c8e78f7d961a940564340b495cb0e248b3dd0f5a6df8'}
+  - {seq: 2, role: markers, filename: assets/KR6p0086_002.markers.yaml, hash: 'sha256:26066886f6b43ef3ce67a6b95ccbe90df541e329f25f9258712b94b18cfbafa3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0086_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 10110
+  label: 西方要決科註卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0086_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 西方要決科註
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0086_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 13434
+  label: 西方要決科註卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0086_X_002-mulu-1
+    span:
+    - body
+    - 9211
+    - 9211
+  label: 大唐大慈恩寺上座唯識基法師真像
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0086_X_002-mulu-2
+    span:
+    - body
+    - 9298
+    - 9298
+  label: No. 1145-A (附)辨西方要決真偽造疑
+  type: mulu
+  level: 1
+hash: sha256:6d03b821a5a8ebec522e16da990134533c5f161f42db35effe1977cadff522ed
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

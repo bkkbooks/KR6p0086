@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR6p0086/X/v1
+canonical_location: https://kanripo.org/bkk/KR6p0086/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西方要決科註
+  identifiers:
+    krp: KR6p0086
+    cbeta: X61n1145
+    cbeta_old_id: X61n1145
+    authorityid: CA0003514
+    json_key: X1145
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1145.xml
+    old_id: X61n1145
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0086_000-X.yaml, hash: 'sha256:7deccbdaaec335cbe21aa116bba845a86c4e57699ea61dba610b35783e4d92b5'}
+  - {seq: 1, filename: KR6p0086_001-X.yaml, hash: 'sha256:6076c483d67e1b7c0b1aa9b06b72937de9899e9c168270d4ac4baa7662bc8495'}
+  - {seq: 2, filename: KR6p0086_002-X.yaml, hash: 'sha256:20060d089d3ed047c91285a271c2f5972d33486c0a246a84193c2db185e407f4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0086_000-X.markers.yaml, hash: 'sha256:d0003da5104ce3f01d55aeea5f240671d791232b1736b23efc58a624dfc47035'}
+  - {seq: 1, role: markers, filename: assets/KR6p0086_001-X.markers.yaml, hash: 'sha256:8b8c879bb6b551359d87da13168804d17e72a9e65652e41b0bdb6c7d5e08f51c'}
+  - {seq: 2, role: markers, filename: assets/KR6p0086_002-X.markers.yaml, hash: 'sha256:1807652a44033a1c3672c59a4bbe331287ab0b91c255110da59daec049113245'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0086_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 10110
+  label: 西方要決科註卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0086_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 西方要決科註
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0086_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 13434
+  label: 西方要決科註卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0086_X_002-mulu-1
+    span:
+    - body
+    - 9211
+    - 9211
+  label: 大唐大慈恩寺上座唯識基法師真像
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0086_X_002-mulu-2
+    span:
+    - body
+    - 9298
+    - 9298
+  label: No. 1145-A (附)辨西方要決真偽造疑
+  type: mulu
+  level: 1
+hash: sha256:d8f1f2186321d979ef0642c1f197c1181372881876052e9af4c29602b14e7d52

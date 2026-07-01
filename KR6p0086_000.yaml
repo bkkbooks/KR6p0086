@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0086/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西方要決科註
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1145.xml
+    old_id: X61n1145
+hash: sha256:7deccbdaaec335cbe21aa116bba845a86c4e57699ea61dba610b35783e4d92b5
